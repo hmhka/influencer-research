@@ -8,3 +8,10 @@ All notable changes to this project will be documented in this file. See [standa
 ### Chores
 
 * initialize research project with Feynman skills and semantic commit guardrails 1871770
+
+## 0.1.0 (2026-06-10)
+
+
+### Chores
+
+* initialize research project with Feynman skills and semantic commit guardrails 1871770
