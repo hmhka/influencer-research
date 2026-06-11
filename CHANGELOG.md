@@ -10,6 +10,17 @@ All notable changes to this project will be documented in this file. See [standa
 * add initial CHANGELOG.md 566b842
 * add typescript dev dependency b3d5484
 * initialize research project with Feynman skills and semantic commit guardrails 1871770
+* update changelog fdb5f43
+* update CHANGELOG.md with first commits 81df546
+
+## 0.1.0 (2026-06-11)
+
+
+### Chores
+
+* add initial CHANGELOG.md 566b842
+* add typescript dev dependency b3d5484
+* initialize research project with Feynman skills and semantic commit guardrails 1871770
 * update CHANGELOG.md with first commits 81df546
 
 ## 0.1.0 (2026-06-11)
